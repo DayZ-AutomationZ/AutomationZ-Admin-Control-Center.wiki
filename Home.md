@@ -64,13 +64,13 @@ AutomationZ Admin Control Center acts as the **master controller** for:
 - **AutomationZ Uploader**  
   Safely deploy configuration presets to servers using FTP/FTPS with preview, validation, and automatic backups.
 
-- *AutomationZ Mod Update Auto Deploy**  
+- **AutomationZ Mod Update Auto Deploy**  
   Watches Steam !workshop folder for updates mods deploys and updates your server works together with Restart Companion.
 
-- *AutomationZ Restart Companion**  
+- **AutomationZ Restart Companion**  
   Watches a markerfile send by Mod Update auto Deploy after a mod update and triggers a restart after detecting change in the markerfile.
 
-- *AutomationZ Restart Loop Guard**  
+- **AutomationZ Restart Loop Guard**  
   Protects servers from restart loops and locks it, manual unlock required.
 
 - **Future AutomationZ Tools**  
